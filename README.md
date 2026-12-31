@@ -9,4 +9,7 @@ Alp Tokat
 5.çıkan sonucu ekrana yazdır.<br/>
 6.bitir<br/>
 
+<img width="493" height="667" alt="image" src="https://github.com/user-attachments/assets/5a427251-cd00-43d3-9ef7-97f649361e21" />
+
+
 ## programlama temelleri 9.sınıf ders kitabı
