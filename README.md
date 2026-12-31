@@ -1,4 +1,4 @@
-<img width="794" height="1122" alt="3" src="https://github.com/user-attachments/assets/932e9378-1221-475f-8aba-1d68a1288cbd" />Alp Tokat
+Alp Tokat
 # Kod-Asistan v0.1
 ## Kullanıcılara günlük işlerinde (hesaplama, selamlama vb.) yardımcı olacak bir dijital asistan tasarlamak
 ## v1.0 Akıllı Menü: Kullanıcının yemek ihtiyacını gidermek amacı ile bir yemek menüsü tarifi yapar. v2.0 Veri Saklama: Kullanıcıya ait özel bilgiler saklanması.
